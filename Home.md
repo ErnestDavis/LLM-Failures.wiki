@@ -8,7 +8,7 @@ The Wiki is organized by type of error involved. Each example should be placed o
 * [Ethics](Ethics)
 * [Logic](Logic)
 * [Math](Math)
-* [Physical reasoning](PhysicalReasoning)
+* [Physical reasoning](Physical Reasoning)
 *
 
 
