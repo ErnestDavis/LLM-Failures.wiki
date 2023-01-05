@@ -1,1 +1,1 @@
-Failures in [ChatGPT](chat.openai.com/)
+Failures in ChatGPT
