@@ -9,7 +9,9 @@ The Wiki is organized by type of error involved. Each example should be placed o
 * [Logic](Logic)
 * [Math](Math)
 * [Physical reasoning](Physical-reasoning)
-*
+* [Psychological reasoning](Psychological-reasoning)
+* [Temporal reasoning](Temporal-reasoning)
+* [Other](Other)
 
 
 
